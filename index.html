@@ -4,56 +4,48 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="asset/SS.css" />
-    <title>All In One | CV Template</title>
+    <title>CV-preparation Group 4</title>
   </head>
-
   <body>
     <!-- Header Section -->
-    <header>
-      <div class="header-container">
-        <h1><span>All In One</span> CV Preparation Template</h1>
-
-        <nav>
-          <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="asset/p.html">About Us</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-      </div>
+    <header class="header-container">
+      <h1><span>All In One</span> CV Preparation Template</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="asset/p.html">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </header>
 
     <!-- Home Section -->
-    <section id="home">
-      <div class="home-wrapper">
+    <main>
+      <section id="home" class="home-wrapper">
         <h2>Welcome to the All In One CV Template</h2>
         <p>
           Your complete solution for building a clean, professional CV easily.
         </p>
-      </div>
-    </section>
+      </section>
 
-    <!-- CV Form Section -->
-    <section id="cv-form">
-      <div class="form-container">
+      <!-- CV Form Section -->
+      <section id="cv-form" class="form-container">
         <form
           action="https://formsubmit.co/f937dc84dc11a73b382cf5de3b931253"
           method="POST"
         >
           <fieldset>
-            <!-- Personal Info -->
+            <h1 id="h2">CV Template</h1>
+
+            <!-- Personal Information -->
             <div class="section-block">
-              <legend><h1>CV Template</h1></legend>
-
               <h3>Personal Information</h3>
-
               <div class="input-group">
-                <label for="name">Full Name:</label><br />
+                <label for="name">Full Name:</label>
                 <input id="name" type="text" name="name" required />
               </div>
-
               <div class="input-group">
-                <label for="email">Email:</label><br />
+                <label for="email">Email:</label>
                 <input
                   id="email"
                   type="email"
@@ -62,9 +54,8 @@
                   required
                 />
               </div>
-
               <div class="input-group">
-                <label for="phone">Phone Number:</label><br />
+                <label for="phone">Phone Number:</label>
                 <input
                   id="phone"
                   type="tel"
@@ -73,12 +64,11 @@
                   required
                 />
               </div>
-
               <div class="input-group">
-                <label for="description">Self Description:</label><br />
+                <label for="description">Self Description:</label>
                 <textarea
-                  name="description"
                   id="description"
+                  name="description"
                   rows="5"
                   placeholder="Write a short biography..."
                 ></textarea>
@@ -89,10 +79,10 @@
             <div class="section-block">
               <h3>Education</h3>
               <div class="input-group">
-                <label for="education">Education Background:</label><br />
+                <label for="education">Education Background:</label>
                 <textarea
-                  name="education"
                   id="education"
+                  name="education"
                   rows="4"
                   placeholder="List your education..."
                 ></textarea>
@@ -103,10 +93,10 @@
             <div class="section-block">
               <h3>Experience</h3>
               <div class="input-group">
-                <label for="experience">Work Experience:</label><br />
+                <label for="experience">Work Experience:</label>
                 <textarea
-                  name="experience"
                   id="experience"
+                  name="experience"
                   rows="4"
                   placeholder="List past jobs or roles..."
                 ></textarea>
@@ -117,41 +107,39 @@
             <div class="section-block">
               <h3>Skills</h3>
               <div class="input-group">
-                <label for="skills">Your Skills:</label><br />
+                <label for="skills">Your Skills:</label>
                 <textarea
-                  name="skills"
                   id="skills"
+                  name="skills"
                   rows="3"
                   placeholder="e.g. Communication, HTML, Leadership..."
                 ></textarea>
               </div>
             </div>
 
+            <!-- Submit Button -->
             <div class="submit-btn">
               <button type="submit">Submit CV</button>
             </div>
           </fieldset>
         </form>
-      </div>
-    </section>
+      </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-      <div class="contact-container">
+      <!-- Contact Section -->
+      <section id="contact" class="contact-container">
         <h2>Contact</h2>
         <p>Have questions? Reach out to us:</p>
         <ul>
           <li>Email: support@cvtemplate.com</li>
           <li>Phone: +251 900000000</li>
         </ul>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <!-- Footer -->
-    <footer>
-      <div class="footer-container">
-        <p>&copy; 2025 All In One CV Template | All Rights Reserved</p>
-      </div>
+    <!-- Footer Section -->
+    <footer class="footer-container">
+      <p>Developed by Group 4</p>
+      <p>&copy; 2025 All In One CV Template | All Rights Reserved</p>
     </footer>
   </body>
 </html>
